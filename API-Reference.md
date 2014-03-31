@@ -1,5 +1,5 @@
 * [Table Options](https://github.com/shymonk/django-table/wiki/API-Reference#table-options)
-* [Buildin Columns](https://github.com/shymonk/django-table/wiki/API-Reference#buildin-columns)
+* [Buildin Columns](https://github.com/shymonk/django-table/wiki/API-Reference#build-in-column)
 * [Custom Column](https://github.com/shymonk/django-table/wiki/API-Reference#custom-column)
 
 
