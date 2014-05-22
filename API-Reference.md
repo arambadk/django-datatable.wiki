@@ -143,14 +143,21 @@ In order to define the model data source, customize attributes of the table, tab
   **default**: u"Next"
 
 * #### ext\_button
-  Hide extense button if False.
+  Hide extense button on top-left corner if False.
 
   **type**: boolean
 
   **default**: False
 
 * #### ext\_button\_template
-  Template for rending extense button(top-left corner).
+  Template for rending extense button.
+
+  **type**: string
+
+  **default**: None
+
+* #### ext\_button\_template\_name
+  Template name for rending extense button.
 
   **type**: string
 
