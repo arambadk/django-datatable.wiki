@@ -66,7 +66,7 @@ In order to define the model data source, customize attributes of the table, tab
             id = Column(field='id')
             name = Column(field='name')
             class Meta:
-                sort = [(0, 'asc'), ('1', 'desc')]
+                sort = [(0, 'asc'), (1, 'desc')]
 
 
 * #### search
