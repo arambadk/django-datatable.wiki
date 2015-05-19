@@ -296,9 +296,11 @@ In order to define the model data source, customize attributes of the table, tab
         
         # tables.py
         from table import Table
+        from table.utils import A
         from table.columns import LinkColumn, Link
+
         class PersonTable(Table):
-            action = LinkColumn(header=u'操作', links=[Link(text=u'编辑', viewname='app.views.edit', args=('id',)),]
+            action = LinkColumn(header=u'操作', links=[Link(text=u'编辑', viewname='app.views.edit', args=(A('id'),)),]
 
     ##### class *table.columns*.***Link***(*text*, *viewname*, *args=[]*, *kwargs={}*, *urlconf=None*, *current_app=None*)
 
