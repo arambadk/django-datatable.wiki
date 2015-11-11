@@ -304,8 +304,9 @@ In order to define the model data source, customize attributes of the table, tab
 
     ##### class *table.columns*.***Link***(*text*, *complete_url_in_text=False*, *viewname*, *args=[]*, *kwargs={}*, *urlconf=None*, *current_app=None*)
 
-    Represents a label `<a>` with hyperlink, it will render as `<a  href="http://example.com">text</a>`. 
-    If, `text=A(http://example.com) and complete_url_in_text=True` it will render `<a  href="http://example.com">http://example.com</a>`
+    Represents a label `<a>` with hyperlink, it will render as `<a  href="http://example.com">text</a>`.
+
+    If, `text=A(http://example.com)` and `complete_url_in_text=True` it will render `<a  href="http://example.com">http://example.com</a>`
 
     **Parameters:**
     * **text**: content of tag `<a>`, a unicode string or a *Accessor* instance.
